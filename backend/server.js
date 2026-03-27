@@ -16,11 +16,11 @@ app.get("/irrigation", async (req, res) => {
 
     try {
         const weather = await getWeather(lat, lon);
-        const advice = getIrrigationAdvice(weather);
+        const advice = getIrrigationAdvice(weather.temperature);
 
         
         res.json({
-            temperature: weather,
+            temperature: weather.temperature,
             advice: advice
         });
 

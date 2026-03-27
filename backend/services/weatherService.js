@@ -6,6 +6,6 @@ module.exports = async function getWeather(lat, lon) {
     const response = await axios.get(url);
   
     return {
-        temperature: response.data.current.temperature
+        temperature: response.data.current_weather.temperature
     };
 };
